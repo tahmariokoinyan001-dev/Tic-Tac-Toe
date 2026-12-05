@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Tic Tac Toe/Tic Tac Toe.vcxproj" Id="f0aa2ff5-e719-439c-babe-e3a0cf8a8b95" />
+</Solution>
